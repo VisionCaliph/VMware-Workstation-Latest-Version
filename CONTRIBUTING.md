@@ -1,7 +1,7 @@
 # VMware Workstation
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/VMware-Workstation-Latest-Version)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/VMware-Workstation-Latest-Version)
+> #### Archive Раsswоrd: `2026`
 
 Desktop hypervisor that enables running multiple virtual machines with different operating systems simultaneously on a single PC for development, testing and deployment.
 
